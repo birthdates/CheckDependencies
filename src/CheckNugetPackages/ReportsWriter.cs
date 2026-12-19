@@ -45,6 +45,17 @@ public static class ReportsWriter
             generatedReports.Add(mdPath);
         }
 
+        // Generate JSON file if requested
+        if (arguments.ReportTypes.Contains("json"))
+        {
+            var jsonPath = string.IsNullOrEmpty(arguments.ReportDirectory)
+                ? "packages.json"
+                : Path.Combine(arguments.ReportDirectory, "packages.json");
+
+            JsonReportGenerator.Generate(jsonPath, "NuGet Packages Report", packageGroups, ignoredPackages, arguments);
+            generatedReports.Add(jsonPath);
+        }
+
         // Generate upgrade command files if requested
         var upgradeCommands = UpgradeCommandsGenerator.Generate(packageGroups, arguments, arguments.ReportDirectory);
         generatedReports.AddRange(upgradeCommands);

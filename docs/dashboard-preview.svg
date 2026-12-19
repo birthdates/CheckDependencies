@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 560" width="1120" height="560" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <rect width="1120" height="560" fill="#0d1117" rx="12"/>
+  <rect x="0" y="0" width="1120" height="560" fill="none" stroke="#30363d" stroke-width="2" rx="12"/>
+
+  <!-- Header -->
+  <text x="40" y="54" fill="#e6edf3" font-size="26" font-weight="700">NuGet Packages Report</text>
+  <text x="40" y="78" fill="#8b949e" font-size="13">Generated on 2026-12-18 19:18:00 -05:00  &#183;  CheckDependencies Dashboard</text>
+  <line x1="40" y1="98" x2="1080" y2="98" stroke="#30363d" stroke-width="1"/>
+
+  <!-- KPI Cards -->
+  <g transform="translate(40,120)">
+    <rect width="196" height="84" rx="10" fill="#161b22" stroke="#30363d"/>
+    <text x="18" y="28" fill="#8b949e" font-size="11" font-weight="600">TOTAL PACKAGES</text>
+    <text x="18" y="64" fill="#58a6ff" font-size="30" font-weight="700">24</text>
+  </g>
+  <g transform="translate(251,120)">
+    <rect width="196" height="84" rx="10" fill="#161b22" stroke="#30363d"/>
+    <text x="18" y="28" fill="#8b949e" font-size="11" font-weight="600">VULNERABLE</text>
+    <text x="18" y="64" fill="#f85149" font-size="30" font-weight="700">2</text>
+  </g>
+  <g transform="translate(462,120)">
+    <rect width="196" height="84" rx="10" fill="#161b22" stroke="#30363d"/>
+    <text x="18" y="28" fill="#8b949e" font-size="11" font-weight="600">DEPRECATED</text>
+    <text x="18" y="64" fill="#d29922" font-size="30" font-weight="700">1</text>
+  </g>
+  <g transform="translate(673,120)">
+    <rect width="196" height="84" rx="10" fill="#161b22" stroke="#30363d"/>
+    <text x="18" y="28" fill="#8b949e" font-size="11" font-weight="600">UPDATES AVAILABLE</text>
+    <text x="18" y="64" fill="#3fb950" font-size="30" font-weight="700">7</text>
+  </g>
+  <g transform="translate(884,120)">
+    <rect width="196" height="84" rx="10" fill="#161b22" stroke="#30363d"/>
+    <text x="18" y="28" fill="#8b949e" font-size="11" font-weight="600">UNIQUE LICENSES</text>
+    <text x="18" y="64" fill="#e6edf3" font-size="30" font-weight="700">4</text>
+  </g>
+
+  <!-- Toolbar -->
+  <rect x="40" y="226" width="380" height="36" rx="8" fill="#161b22" stroke="#30363d"/>
+  <text x="56" y="249" fill="#8b949e" font-size="13">Search packages, licenses, or projects...</text>
+
+  <rect x="434" y="228" width="54" height="32" rx="16" fill="#58a6ff"/>
+  <text x="452" y="249" fill="#0d1117" font-size="12" font-weight="700">All</text>
+  <rect x="498" y="228" width="90" height="32" rx="16" fill="#161b22" stroke="#30363d"/>
+  <text x="513" y="249" fill="#e6edf3" font-size="12">Vulnerable</text>
+  <rect x="598" y="228" width="94" height="32" rx="16" fill="#161b22" stroke="#30363d"/>
+  <text x="613" y="249" fill="#e6edf3" font-size="12">Deprecated</text>
+  <rect x="702" y="228" width="76" height="32" rx="16" fill="#161b22" stroke="#30363d"/>
+  <text x="717" y="249" fill="#e6edf3" font-size="12">Updates</text>
+
+  <!-- Table -->
+  <rect x="40" y="280" width="1040" height="232" rx="10" fill="#161b22" stroke="#30363d"/>
+  <rect x="40" y="280" width="1040" height="40" rx="10" fill="#1c2128"/>
+  <line x1="40" y1="320" x2="1080" y2="320" stroke="#30363d"/>
+
+  <text x="58" y="305" fill="#8b949e" font-size="11" font-weight="700">PACKAGE</text>
+  <text x="310" y="305" fill="#8b949e" font-size="11" font-weight="700">STATUS</text>
+  <text x="430" y="305" fill="#8b949e" font-size="11" font-weight="700">RESOLVED</text>
+  <text x="560" y="305" fill="#8b949e" font-size="11" font-weight="700">LATEST</text>
+  <text x="690" y="305" fill="#8b949e" font-size="11" font-weight="700">LICENSE</text>
+  <text x="820" y="305" fill="#8b949e" font-size="11" font-weight="700">PROJECTS</text>
+
+  <!-- Row 1 -->
+  <text x="58" y="352" fill="#e6edf3" font-size="13" font-weight="600">Newtonsoft.Json</text>
+  <rect x="310" y="336" width="66" height="22" rx="11" fill="#2b2615"/>
+  <text x="323" y="351" fill="#d29922" font-size="11" font-weight="700">Update</text>
+  <text x="430" y="352" fill="#58a6ff" font-size="13" font-family="monospace">13.0.1</text>
+  <text x="560" y="352" fill="#3fb950" font-size="13" font-family="monospace" font-weight="700">13.0.3</text>
+  <text x="690" y="352" fill="#e6edf3" font-size="13">MIT</text>
+  <text x="820" y="352" fill="#8b949e" font-size="13">DemoApi, Worker</text>
+  <line x1="40" y1="368" x2="1080" y2="368" stroke="#30363d"/>
+
+  <!-- Row 2 -->
+  <text x="58" y="400" fill="#e6edf3" font-size="13" font-weight="600">System.Text.Json</text>
+  <rect x="310" y="384" width="84" height="22" rx="11" fill="#331c1e"/>
+  <text x="322" y="399" fill="#f85149" font-size="11" font-weight="700">Vulnerable</text>
+  <text x="430" y="400" fill="#f85149" font-size="13" font-family="monospace" font-weight="700">8.0.0</text>
+  <text x="560" y="400" fill="#3fb950" font-size="13" font-family="monospace" font-weight="700">8.0.5</text>
+  <text x="690" y="400" fill="#e6edf3" font-size="13">MIT</text>
+  <text x="820" y="400" fill="#8b949e" font-size="13">DemoApi</text>
+  <line x1="40" y1="416" x2="1080" y2="416" stroke="#30363d"/>
+
+  <!-- Row 3 -->
+  <text x="58" y="448" fill="#e6edf3" font-size="13" font-weight="600">Serilog</text>
+  <rect x="310" y="432" width="44" height="22" rx="11" fill="#172d1f"/>
+  <text x="323" y="447" fill="#3fb950" font-size="11" font-weight="700">OK</text>
+  <text x="430" y="448" fill="#58a6ff" font-size="13" font-family="monospace">4.1.0</text>
+  <text x="560" y="448" fill="#e6edf3" font-size="13" font-family="monospace">4.1.0</text>
+  <text x="690" y="448" fill="#e6edf3" font-size="13">Apache-2.0</text>
+  <text x="820" y="448" fill="#8b949e" font-size="13">DemoApi, Gateway</text>
+  <line x1="40" y1="464" x2="1080" y2="464" stroke="#30363d"/>
+
+  <!-- Row 4 -->
+  <text x="58" y="496" fill="#e6edf3" font-size="13" font-weight="600">FluentValidation</text>
+  <rect x="310" y="480" width="84" height="22" rx="11" fill="#2b2615"/>
+  <text x="321" y="495" fill="#d29922" font-size="11" font-weight="700">Deprecated</text>
+  <text x="430" y="496" fill="#d29922" font-size="13" font-family="monospace">10.4.0</text>
+  <text x="560" y="496" fill="#3fb950" font-size="13" font-family="monospace" font-weight="700">11.9.0</text>
+  <text x="690" y="496" fill="#e6edf3" font-size="13">Apache-2.0</text>
+  <text x="820" y="496" fill="#8b949e" font-size="13">DemoApi</text>
+
+  <!-- Footer -->
+  <text x="40" y="538" fill="#8b949e" font-size="12">CheckDependencies Report Dashboard</text>
+  <text x="820" y="538" fill="#8b949e" font-size="12">100% self-contained &#183; zero external requests</text>
+</svg>

@@ -43,7 +43,7 @@ public class HtmlReportGeneratorTests : IDisposable
     public void Generate_ContainsGeneratedOnLine()
     {
         var html = GenerateAndRead("Test Report", [], [], checkLatest: true);
-        Assert.Contains("<p>Generated on: ", html);
+        Assert.Contains("Generated on ", html);
     }
 
     [Fact]
@@ -145,7 +145,7 @@ public class HtmlReportGeneratorTests : IDisposable
 
         var html = GenerateAndRead("Test Report", packages, [], checkLatest: true);
 
-        Assert.Contains("<a href=\"https://licenses.nuget.org/MIT\" target=\"_blank\">View License</a>", html);
+        Assert.Contains("<a href=\"https://licenses.nuget.org/MIT\" target=\"_blank\" rel=\"noopener noreferrer\">View License</a>", html);
     }
 
     [Fact]
@@ -171,9 +171,9 @@ public class HtmlReportGeneratorTests : IDisposable
         Assert.Contains("<style>", html);
         Assert.Contains(".package-name", html);
         Assert.Contains(".published-date", html);
-        Assert.Contains(".different", html);
-        Assert.Contains(".deprecated", html);
-        Assert.Contains(".vulnerable", html);
+        Assert.Contains(".kpi-grid", html);
+        Assert.Contains(".badge-warn", html);
+        Assert.Contains(".badge-danger", html);
         Assert.Contains(".icon-deprecated", html);
         Assert.Contains(".icon-vulnerable", html);
         Assert.Contains(".version-deprecated", html);
@@ -199,7 +199,7 @@ public class HtmlReportGeneratorTests : IDisposable
 
         var html = GenerateAndRead("Test Report", packages, [], checkLatest: true);
 
-        Assert.Contains("<strong><a href=\"https://www.nuget.org/packages/Newtonsoft.Json/13.0.3\" target=\"_blank\">13.0.3</a></strong>", html);
+        Assert.Contains("<strong><a href=\"https://www.nuget.org/packages/Newtonsoft.Json/13.0.3\" target=\"_blank\" rel=\"noopener noreferrer\">13.0.3</a></strong>", html);
         Assert.Contains("<strong>2023-03-08</strong>", html);
     }
 
@@ -269,7 +269,7 @@ public class HtmlReportGeneratorTests : IDisposable
 
         var html = GenerateAndRead("Test Report", packages, [], checkLatest: true);
 
-        Assert.Contains("<strong><a href=\"https://example.com/latest\" target=\"_blank\">2.0.0</a></strong>", html);
+        Assert.Contains("<strong><a href=\"https://example.com/latest\" target=\"_blank\" rel=\"noopener noreferrer\">2.0.0</a></strong>", html);
         Assert.Contains("<strong>Apache-2.0</strong>", html);
         Assert.Contains("<strong>2024-06-15</strong>", html);
     }

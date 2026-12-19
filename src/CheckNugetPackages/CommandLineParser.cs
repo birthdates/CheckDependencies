@@ -64,7 +64,7 @@ public static class CommandLineParser
                 while (i < args.Length && !args[i].StartsWith("--"))
                 {
                     var reportType = RemoveQuotes(args[i]).ToLowerInvariant();
-                    if (reportType == "csv" || reportType == "html" || reportType == "md")
+                    if (reportType == "csv" || reportType == "html" || reportType == "md" || reportType == "json")
                     {
                         if (!reportTypes.Contains(reportType))
                         {
@@ -73,7 +73,7 @@ public static class CommandLineParser
                     }
                     else
                     {
-                        Console.WriteLine($"Warning: Invalid report type '{args[i]}'. Valid values are 'csv', 'html', and 'md'.");
+                        Console.WriteLine($"Warning: Invalid report type '{args[i]}'. Valid values are 'csv', 'html', 'md', and 'json'.");
                     }
                     i++;
                 }
@@ -137,8 +137,9 @@ public static class CommandLineParser
         if (string.IsNullOrEmpty(value))
             return value;
 
-        if ((value.StartsWith("\"") && value.EndsWith("\"")) ||
-            (value.StartsWith("'") && value.EndsWith("'")))
+        if (value.Length >= 2 &&
+            ((value.StartsWith("\"") && value.EndsWith("\"")) ||
+             (value.StartsWith("'") && value.EndsWith("'"))))
         {
             return value.Substring(1, value.Length - 2);
         }
